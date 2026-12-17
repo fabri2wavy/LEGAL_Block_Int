@@ -1,0 +1,483 @@
+.about,
+.activities,
+.founders-intro,
+.history,
+.governance,
+.contact {
+  display: grid;
+  gap: 7.6%;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+.about {
+  gap: 7.3%;
+  grid-template-columns: 46% auto;
+}
+.about-photo,
+.activity-photo {
+  min-height: 375px;
+  align-self: stretch;
+  position: relative;
+}
+.about-photo img {
+  object-fit: cover;
+  filter: saturate(0.74);
+  object-position: 43% 50%;
+}
+.about-photo::after {
+  position: absolute;
+  content: "";
+  top: 20px;
+  bottom: -13px;
+  left: -13px;
+  right: 20px;
+  border: 1px solid var(--sand);
+  z-index: -1;
+}
+.principles {
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+.principles li {
+  font-size: 13px;
+  line-height: 1.55;
+  font-weight: 500;
+}
+:is(.about, .value-list, .areas, .activities, .governance) svg.lucide {
+  color: var(--gold);
+  stroke-width: 1.45;
+}
+.principles svg {
+  margin-bottom: 10px;
+}
+.mission {
+  position: relative;
+  text-align: center;
+  padding-block: var(--space);
+}
+.mission p {
+  margin: 29px auto 0;
+  font: 400 clamp(33px, 2.85vw, 50px)/1.3 var(--serif);
+  letter-spacing: -0.014em;
+  max-width: 1070px;
+  text-wrap: balance;
+}
+.values h2 {
+  text-align: center;
+  margin-bottom: 52px;
+}
+.value-list li {
+  padding-inline: clamp(22px, 3.2vw, 52px);
+  border-left: 1px solid var(--line);
+}
+.value-list li:first-child {
+  padding-left: 0;
+  border: 0;
+}
+.value-list li:last-child {
+  padding-right: 0;
+}
+.value-list h3 {
+  margin: 24px 0 10px;
+}
+.value-list .copy,
+.areas .copy,
+.activities .copy,
+.profile .copy {
+  font-size: 15px;
+  line-height: 1.7;
+}
+.practice,
+.origins {
+  background: var(--paper);
+}
+.areas {
+  gap: 4%;
+  margin-top: 46px;
+}
+.areas article {
+  border-top: 1px solid var(--gold);
+  padding-top: 26px;
+  display: flex;
+  flex-direction: column;
+}
+.areas span {
+  color: var(--gold-text);
+  font: italic 26px var(--serif);
+}
+.areas h3 {
+  margin: 28px 0 13px;
+  max-width: 100%;
+  flex-grow: 1;
+}
+.areas .copy {
+  max-width: 36ch;
+}
+.activities ul {
+  margin-top: 34px;
+}
+.activities li {
+  display: flex;
+  gap: 22px;
+  align-items: flex-start;
+  padding-block: 22px;
+  border-top: 1px solid var(--line);
+}
+.activities h3 {
+  font-size: clamp(24px, 1.84vw, 30px);
+  margin-bottom: 6px;
+}
+.activities li:last-child {
+  padding-bottom: 0;
+}
+.activities li > svg {
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+.activity-photo img {
+  object-position: 55% 50%;
+}
+.founders-intro {
+  align-items: end;
+}
+.founders-intro .section-title {
+  margin-bottom: 18px;
+}
+.subtitle {
+  font-size: clamp(23px, 1.85vw, 32px);
+  color: var(--gold-text);
+  font-style: italic;
+  line-height: 1.3;
+  max-width: 34ch;
+}
+.profiles {
+  gap: 5%;
+  margin: 46px 0;
+}
+.profile {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.profile .copy {
+  margin-top: 10px;
+}
+.profile h3 {
+  font-size: clamp(24px, 2vw, 30px);
+}
+.portrait,
+.portrait-pending {
+  position: relative;
+  flex: none;
+  width: 32%;
+  aspect-ratio: 1/1.08;
+}
+.portrait-pending {
+  background: #ebe9e2;
+  color: #645a49;
+  font-size: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-direction: column;
+  padding: 18px;
+  text-align: center;
+}
+.portrait-pending svg {
+  stroke-width: 1.1;
+}
+.profile:has(.portrait) {
+  align-items: flex-start;
+}
+.role,
+.profile dt {
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 12px;
+}
+.role {
+  color: var(--gold-text);
+}
+.profile dd {
+  font-size: 14px;
+  line-height: 1.7;
+}
+.history {
+  border-top: 1px solid var(--line);
+  padding-top: 46px;
+  grid-template-columns: 27% auto;
+  align-items: start;
+}
+.history h2,
+.governance h2,
+.application h2 {
+  font-size: clamp(32px, 2.65vw, 44px);
+}
+.membership {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.membership .section-title {
+  margin-bottom: 18px;
+}
+.membership .copy {
+  max-width: 49ch;
+  color: #e4e7eb;
+}
+.membership ul {
+  margin-block: 28px 36px;
+  line-height: 1.65;
+  font-size: 15px;
+}
+.membership li svg {
+  stroke-width: 1.9;
+  color: var(--sand);
+  margin-top: 3px;
+}
+.map {
+  position: absolute;
+  top: 50%;
+  right: -8%;
+  transform: translateY(-50%);
+  aspect-ratio: 1640/720;
+  width: 70%;
+  z-index: -1;
+  mask-image: radial-gradient(ellipse closest-side, #000 64%, transparent);
+}
+.governance {
+  padding-block: 68px;
+  grid-template-columns: 35% auto;
+  border-bottom: 1px solid var(--line);
+}
+.contact {
+  grid-template-columns: 33% auto;
+  align-items: start;
+}
+.contact .email {
+  margin-top: 28px;
+}
+@media (max-width: 1100px) {
+  .principles li {
+    font-size: 12px;
+  }
+  .about,
+  .activities,
+  .contact {
+    gap: 5%;
+  }
+  .value-list li {
+    padding-inline: 24px;
+  }
+  .profiles {
+    gap: 30px;
+  }
+  .areas h3 {
+    font-size: 26px;
+  }
+  .map {
+    opacity: 0.68;
+  }
+}
+@media (max-width: 1023px) {
+  .value-list {
+    row-gap: 34px;
+  }
+  .value-list li:nth-child(odd) {
+    padding-left: 0;
+    border-left: 0;
+  }
+  .value-list li:nth-child(even) {
+    padding-right: 0;
+  }
+  .portrait-pending,
+  .portrait {
+    width: 156px;
+  }
+  .membership .copy {
+    max-width: 47ch;
+  }
+}
+@media (max-width: 850px) {
+  .about,
+  .activities,
+  .founders-intro,
+  .history,
+  .governance,
+  .contact {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .about-photo,
+  .activity-photo {
+    width: 100%;
+    align-self: start;
+    min-height: 0;
+    aspect-ratio: 1.85;
+  }
+  .about-photo {
+    margin-bottom: 16px;
+  }
+  .principles li {
+    font-size: 13px;
+    display: grid;
+    align-content: start;
+  }
+  .history,
+  .founders-intro,
+  .governance {
+    gap: 17px;
+  }
+  .contact .email {
+    margin-top: 16px;
+  }
+  .membership .map {
+    width: 100%;
+    opacity: 0.32;
+  }
+  .areas h3 {
+    font-size: 24px;
+  }
+  .areas .copy {
+    font-size: 14px;
+  }
+}
+@media (max-width: 767px) {
+  .areas {
+    margin-top: 35px;
+    gap: 30px;
+  }
+  .areas article {
+    padding-top: 19px;
+  }
+  .areas h3 {
+    max-width: none;
+    font-size: 27px;
+    margin-top: 17px;
+  }
+  .areas .copy {
+    font-size: 15px;
+    max-width: 100%;
+  }
+  .areas svg {
+    width: 31px;
+  }
+  .history {
+    padding-top: 30px;
+  }
+  .governance {
+    padding-block: 46px;
+  }
+  .governance svg {
+    width: 32px;
+  }
+  .profiles {
+    margin-block: 30px;
+  }
+  .profile {
+    gap: 18px;
+  }
+  .portrait-pending {
+    width: 30%;
+    min-height: 112px;
+    padding: 10px;
+    font-size: 11px;
+  }
+  .portrait-pending svg {
+    width: 30px;
+  }
+  .profile h3 {
+    font-size: 23px;
+  }
+  .profile .copy {
+    font-size: 13px;
+  }
+  .principles {
+    gap: 10px;
+  }
+  .principles li {
+    font-size: clamp(10px, 2.74vw, 13px);
+  }
+  .mission p {
+    font-size: clamp(26px, 6.4vw, 34px);
+  }
+  .about-photo::after {
+    bottom: -8px;
+    left: -8px;
+  }
+  .values h2 {
+    text-align: left;
+    margin-bottom: 32px;
+  }
+  .activities li {
+    gap: 15px;
+  }
+}
+@media (max-width: 639px) {
+  .value-list li:nth-child(n) {
+    border: 0;
+    padding: 0 0 0 54px;
+    position: relative;
+  }
+  .value-list li svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 29px;
+  }
+  .value-list h3 {
+    margin-top: 0;
+    margin-bottom: 6px;
+  }
+  .profile:has(.portrait) {
+    flex-direction: column;
+  }
+  .portrait {
+    width: 100%;
+    aspect-ratio: 1/1;
+  }
+  .about-photo,
+  .activity-photo {
+    aspect-ratio: 1.42;
+  }
+  .membership .map {
+    inset: auto -20% 1% auto;
+    transform: none;
+    width: 130%;
+    opacity: 0.23;
+  }
+  .membership ul {
+    font-size: 14px;
+  }
+  .governance .flex {
+    gap: 12px;
+  }
+  .governance h2 {
+    font-size: 30px;
+  }
+}
+@media (max-width: 380px) {
+  .principles {
+    grid-template-columns: 1fr;
+  }
+  .principles li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+  }
+  .principles svg {
+    margin: 0;
+  }
+  .portrait-pending {
+    width: 32%;
+    font-size: 10px;
+  }
+}

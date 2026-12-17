@@ -1,0 +1,14 @@
+@import "tailwindcss" source("../");
+@import "./styles/base.css";
+@import "./styles/layout.css";
+@import "./styles/hero.css";
+@import "./styles/sections.css";
+@import "./styles/forms.css";
+
+@theme inline {
+  --font-sans: var(--montserrat), Arial, sans-serif;
+  --font-serif: var(--source-serif), Georgia, serif;
+  --color-navy: var(--navy);
+  --color-gold: var(--gold);
+  --color-sand: var(--sand);
+}

@@ -1,0 +1,7 @@
+recursos
+revision
+tmp
+test-results
+playwright-report
+tests
+.env*

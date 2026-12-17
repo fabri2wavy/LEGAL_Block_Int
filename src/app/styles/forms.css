@@ -1,0 +1,168 @@
+.application {
+  --line: #deded9;
+  width: min(760px, 94vw);
+  max-width: 94vw;
+  max-height: 92dvh;
+  overscroll-behavior: contain;
+  color: var(--navy);
+  background: white;
+  border-radius: 4px;
+  text-align: left;
+  padding: 0;
+}
+.application > div {
+  padding: 0 36px 34px;
+}
+.application-head {
+  position: sticky;
+  top: 0;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 2;
+  background: white;
+  padding: 28px 0 20px;
+}
+.application-head .icon-button {
+  margin-right: -7px;
+}
+.application-head button:hover {
+  color: var(--gold-text);
+}
+.application h2 {
+  font-size: 34px;
+}
+.inquiry {
+  position: relative;
+}
+.delivery-note {
+  color: var(--gold-text);
+  font-size: 13px;
+  line-height: 1.55;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.field-grid {
+  gap: 20px 23px;
+}
+.application .field-grid {
+  row-gap: 15px;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+.field label {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.55;
+}
+.field label span {
+  color: var(--ink-soft);
+  font-weight: 400;
+}
+.field :is(input, textarea, select) {
+  display: block;
+  width: 100%;
+  font-size: 16px;
+  line-height: 1.5;
+  border: 1px solid #898e94;
+  border-radius: 2px;
+  background: white;
+  color: var(--navy);
+  padding: 11px 13px;
+}
+.field select {
+  font-size: 15px;
+  min-height: 48px;
+}
+.field textarea {
+  resize: vertical;
+}
+.application .field :is(input, textarea) {
+  padding: 9px 12px;
+}
+.field [aria-invalid="true"] {
+  border-color: var(--red);
+}
+.field-error {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--red);
+  margin-top: 2px;
+}
+.consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin: 22px 0 25px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+.consent input {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: var(--navy);
+  margin-top: 2px;
+  cursor: pointer;
+}
+.consent label {
+  cursor: pointer;
+}
+.consent a {
+  color: var(--navy);
+}
+.trap {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  pointer-events: none;
+}
+.form-feedback {
+  margin-top: 17px;
+  font-size: 14px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-weight: 500;
+}
+.inquiry :is(input, select, textarea):focus-visible,
+.dark .application :focus-visible {
+  outline: 2px solid var(--gold-text);
+  outline-offset: 2px;
+}
+.application :is(input, textarea) {
+  scroll-margin-top: 96px;
+}
+@media (max-width: 639px) {
+  .application > div {
+    padding: 0 21px 26px;
+  }
+  .application h2 {
+    font-size: 26px;
+  }
+  .application-head {
+    padding: 14px 0 18px;
+  }
+  .field select {
+    font-size: 16px;
+  }
+  .field-grid {
+    gap: 16px;
+  }
+  .field label {
+    font-size: 14px;
+  }
+  .inquiry .button {
+    width: 100%;
+  }
+}

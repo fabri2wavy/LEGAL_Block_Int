@@ -1,0 +1,12 @@
+node_modules
+.next
+.vercel
+out
+tmp
+test-results
+playwright-report
+next-env.d.ts
+recursos
+revision
+public
+package-lock.json
